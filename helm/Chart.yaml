@@ -1,0 +1,17 @@
+helm/Chart.yaml  apiVersion: v2
+name: web-app
+description: A Helm chart for deploying web applications on Kubernetes
+type: application
+version: 1.0.0
+appVersion: 1.0.0
+keywords:
+  - web-app
+  - kubernetes
+  - helm
+home: https://github.com/Shubhya1364/kubernetes-deployment-guide
+sources:
+  - https://github.com/Shubhya1364/kubernetes-deployment-guide
+maintainers:
+  - name: DevOps Team
+    email: devops@example.com
+engine: gotpl
